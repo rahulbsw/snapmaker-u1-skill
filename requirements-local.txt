@@ -2,7 +2,7 @@
 -r requirements-core.txt
 torch==2.13.0
 torchvision==0.28.0
-transformers==5.10.1
+transformers==5.25.0
 huggingface-hub==1.5.0
 omegaconf==2.3.0
 einops==0.7.0
